@@ -202,6 +202,7 @@
     (global-name "com.apple.analyticsd.messagetracer")                ;; Analytics message tracer probed by frameworks during init.
     (global-name "com.apple.system.logger")                           ;; Legacy system logger endpoint used by some CLIs.
     (global-name "com.apple.coreservices.launchservicesd")            ;; Launch Services daemon for app registration and UTI resolution.
+    (global-name "com.apple.audio.AudioComponentRegistrar")
 )
 
 (allow system-socket)                                                 ;; AF_SYSTEM sockets used by network stack for kernel event monitoring.

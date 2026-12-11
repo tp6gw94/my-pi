@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.9.1",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "high",
@@ -14,11 +14,15 @@
     "https://github.com/gsanhueza/pi-token-speed",
     "npm:pi-claude-bridge",
     "git:github.com/tp6gw94/pi-extras",
-    "npm:openwiki"
+    "npm:openwiki",
+    "ssh://git@github.com/tp6gw94/pi-voice"
   ],
   "skills": [
     "-skills/make-bot-ui",
-    "-skills/poteto-mode"
+    "-skills/poteto-mode",
+    "-skills/todd-mode",
+    "~/.agents/todd-mode/SKILL.md",
+    "~/.agents/use-ocr/SKILL.md"
   ],
   "theme": "github-light",
   "modelThinkingLevels": {
@@ -31,5 +35,6 @@
   "showHardwareCursor": true,
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
-  }
+  },
+  "radiusIntroShown": true
 }

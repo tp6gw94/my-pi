@@ -2,11 +2,19 @@
   "mcpServers": {
     "figma": {
       "command": "npx",
-      "args": [
-        "-y",
-        "figma-developer-mcp",
-        "--stdio"
-      ]
+      "args": ["-y", "figma-developer-mcp", "--stdio"]
+    },
+    "mcp-atlassian": {
+      "command": "uvx",
+      "args": ["mcp-atlassian"],
+      "env": {
+        "JIRA_URL": "${JIRA_URL}",
+        "JIRA_USERNAME": "${ATLASSIAN_USERNAME}",
+        "JIRA_API_TOKEN": "${JIRA_API_KEY}",
+        "CONFLUENCE_URL": "${CONFLUENCE_URL}",
+        "CONFLUENCE_USERNAME": "${ATLASSIAN_USERNAME}",
+        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_API_KEY}"
+      }
     }
   }
 }

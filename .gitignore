@@ -20,5 +20,6 @@ missions
 tasks
 .DS_Store
 web-search-cache
+/hunk-main/
 agent/extensions/rpc-subagents/data
 agent/rpc-subagents/data
