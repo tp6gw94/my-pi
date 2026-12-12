@@ -1,6 +1,6 @@
 {
   "exaApiKey": "$EXA_API_KEY",
-  "summaryModel": "opencode-go/deepseek-v4.1-flash:low",
+  "summaryModel": "openai-codex/gpt-6-luna:low",
   "searchRouting": {
     "providers": [
       "openai",

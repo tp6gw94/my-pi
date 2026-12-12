@@ -205,6 +205,8 @@
     (global-name "com.apple.audio.AudioComponentRegistrar")
 )
 
+(allow device-microphone)
+
 (allow system-socket)                                                 ;; AF_SYSTEM sockets used by network stack for kernel event monitoring.
 
 ;; Shared-memory segment read used by NotificationCenter plumbing that some CLI frameworks touch during startup.
